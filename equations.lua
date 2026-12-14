@@ -3,7 +3,7 @@
 
 local mathplus = require("modules.mathplus")
 local op = require("modules.op")
-local mat = require("modules.matrix")
+
 app = true      -- Работает ли приложение или пора выходить
 do_color = true  -- включены ли цвета
 
